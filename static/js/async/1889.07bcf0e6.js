@@ -1,0 +1,1 @@
+"use strict";(self.rspackChunkchat_demo=self.rspackChunkchat_demo||[]).push([[1889],{15368(s,e,c){c.r(s.exports={})}}]);

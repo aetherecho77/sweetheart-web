@@ -1,0 +1,1 @@
+"use strict";(self.rspackChunkchat_demo=self.rspackChunkchat_demo||[]).push([[2178],{2041(e,s,c){c.d(s,{createInfoServices:()=>a.v});var a=c(91932);c(2749)}}]);

@@ -1,0 +1,1 @@
+"use strict";(self.rspackChunkchat_demo=self.rspackChunkchat_demo||[]).push([[1546],{4721(e,c,r){r.d(c,{createArchitectureServices:()=>s.S});var s=r(97077);r(2749)}}]);
